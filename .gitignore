@@ -34,3 +34,7 @@ hw/results/train/run/
 hw/results/adapter.tar.gz
 hw/results/adapter/
 hw/results/*.pt
+
+# ผลรอบที่ 1: weights/โมเดล อยู่ใน Release ไม่เก็บในรีโป
+results-run1/*.pt
+results-run1/*.tar.gz
