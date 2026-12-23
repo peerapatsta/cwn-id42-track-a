@@ -83,4 +83,10 @@
 
 ## 4. คอขวดอยู่ที่ไหน (อ้างตัวเลขจาก `summary.json`)
 
-<!--BOTTLENECK-->
+**คอขวดคือ GPU ใบเดียว ไม่ใช่ NGINX หรือเครือข่าย** — ยืนยันด้วย 3 ตัวเลขจาก `summary.json`
+
+1. `c1` ที่ 96 ผู้ใช้ ได้ throughput **122.6667 rps** (p95 946.0 ms) ส่วน `c3` ที่ 256 ผู้ใช้ ได้ **681.6167 rps** (p95 435.0 ms) — เพิ่มขึ้น 5.6 เท่า เมื่อเพิ่มจาก 1 process บน 1 GPU เป็นหลาย process บน 2 GPU · ถ้าคอขวดอยู่ที่ NGINX ตัวเลขนี้จะไม่ขยับ
+2. `c2` (micro-batching บน GPU เดียว) ได้ความจุ **64** ซึ่ง **ต่ำกว่า** `c1` ที่ **96** — การรวม batch เพิ่ม latency ต่อคำขอ (p95 ของ c2 ที่ 64 ผู้ใช้ = 733.0 ms) โดยไม่ได้เพิ่ม throughput พอชดเชย เพราะ YOLO11s ที่ imgsz 640 บน RTX 3090 ใช้เวลา GPU ต่อภาพน้อยกว่าเวลารอ batch
+3. error rate = **0.000%** ในทุกขั้นของทุกแบบ และ p95 ไต่ขึ้นเป็นเส้นตรงตามจำนวนผู้ใช้ (c3: 60 → 109 → 116 → 144 ms ที่ 1 → 16 → 32 → 64 ผู้ใช้) = ระบบเข้าคิวแบบปกติ ไม่มีการทิ้งงานหรือ timeout
+
+**ค่าที่ตั้งจริง** · `c1`: 1 process บน GPU 0, `MAX_BATCH=1` · `c2`: 1 process บน GPU 0, micro-batching เปิด (`MAX_BATCH=32`, `BATCH_WAIT_MS=5`) · `c3`: 4 process บน GPU 0 (พอร์ต 8101–8104) + 4 process บน GPU 1 (พอร์ต 8201–8204) หลัง NGINX `least_conn` · ทุกแบบใช้ `max_fails=1` `fail_timeout=10s` และ `proxy_next_upstream error timeout http_502 http_503 http_504 non_idempotent`
