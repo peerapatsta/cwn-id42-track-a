@@ -1,0 +1,19 @@
+{
+ "seed": 1405513316,
+ "total": 5363,
+ "failed": 0,
+ "success_rate": 1.0,
+ "upstreams_before": [
+  "gpu-0",
+  "gpu-1"
+ ],
+ "upstreams_after": [],
+ "events": {},
+ "slo": {
+  "n": 5363,
+  "error_rate": 0.0,
+  "p95_latency_ms": 339.6,
+  "pass": true
+ },
+ "pass": true
+}
