@@ -1,0 +1,19 @@
+{
+ "tag": "hw-42a-gakesk",
+ "base_model": "yolo11s.pt",
+ "train_seconds": 137.6,
+ "best_epoch": 12,
+ "best_val_metric_mAP50": 0.95717,
+ "files": [
+  {
+   "name": "best.pt",
+   "sha256": "9709f6188a1565327c6281b3b209b8d74903056b0651daba40c73e121a96c764",
+   "bytes": 19150170
+  },
+  {
+   "name": "baseline.pt",
+   "sha256": "52623d48ffeb9056325b5b03674e14d2f8db8ee8c13c4e66bb37a3b969655fdb",
+   "bytes": 94835427
+  }
+ ]
+}

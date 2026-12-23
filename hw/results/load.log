@@ -1,0 +1,105 @@
+[load] c1 n=1    run=1 เริ่ม 2026-12-23T11:45:56.906Z (warm-up 10s + วัด 60s)
+[load] c1 n=1    run=1  ส่ง=756 นับ=647 err=0.000% thr=10.78 rps p95=96.0ms -> PASS
+[load] c1 n=2    run=1 เริ่ม 2026-12-23T11:47:07.419Z (warm-up 10s + วัด 60s)
+[load] c1 n=2    run=1  ส่ง=1395 นับ=1244 err=0.000% thr=20.73 rps p95=104.0ms -> PASS
+[load] c1 n=4    run=1 เริ่ม 2026-12-23T11:48:17.977Z (warm-up 10s + วัด 60s)
+[load] c1 n=4    run=1  ส่ง=2916 นับ=2480 err=0.000% thr=41.33 rps p95=104.0ms -> PASS
+[load] c1 n=8    run=1 เริ่ม 2026-12-23T11:49:28.569Z (warm-up 10s + วัด 60s)
+[load] c1 n=8    run=1  ส่ง=4700 นับ=4307 err=0.000% thr=71.78 rps p95=125.0ms -> PASS
+[load] c1 n=16   run=1 เริ่ม 2026-12-23T11:50:39.234Z (warm-up 10s + วัด 60s)
+[load] c1 n=16   run=1  ส่ง=5214 นับ=5055 err=0.000% thr=84.25 rps p95=212.0ms -> PASS
+[load] c1 n=32   run=1 เริ่ม 2026-12-23T11:51:49.825Z (warm-up 10s + วัด 60s)
+[load] c1 n=32   run=1  ส่ง=7021 นับ=6056 err=0.000% thr=100.93 rps p95=347.0ms -> PASS
+[load] c1 n=48   run=1 เริ่ม 2026-12-23T11:53:00.746Z (warm-up 10s + วัด 60s)
+[load] c1 n=48   run=1  ส่ง=8564 นับ=7697 err=0.000% thr=128.28 rps p95=456.0ms -> PASS
+[load] c1 n=64   run=1 เริ่ม 2026-12-23T11:54:11.980Z (warm-up 10s + วัด 60s)
+[load] c1 n=64   run=1  ส่ง=8003 นับ=7037 err=0.000% thr=117.28 rps p95=667.0ms -> PASS
+[load] c1 n=96   run=1 เริ่ม 2026-12-23T11:55:23.150Z (warm-up 10s + วัด 60s)
+[load] c1 n=96   run=1  ส่ง=8754 นับ=7360 err=0.000% thr=122.67 rps p95=946.0ms -> PASS
+[load] c1 n=128  run=1 เริ่ม 2026-12-23T11:56:34.490Z (warm-up 10s + วัด 60s)
+[load] c1 n=128  run=1  ส่ง=8470 นับ=7418 err=0.000% thr=123.63 rps p95=1232.0ms -> FAIL
+[load] c1 n=192  run=1 เริ่ม 2026-12-23T11:57:46.321Z (warm-up 10s + วัด 60s)
+[load] c1 n=192  run=1  ส่ง=9208 นับ=7744 err=0.000% thr=129.07 rps p95=1784.0ms -> FAIL
+[load] หยุด: ไม่ผ่าน SLO 2 ขั้นติดกัน (ขั้นสุดท้าย n=192)
+[load] summary: c1=96 c2=0 c3=0
+[load] c2 n=1    run=1 เริ่ม 2026-12-23T11:59:02.407Z (warm-up 10s + วัด 60s)
+[load] c2 n=1    run=1  ส่ง=757 นับ=648 err=0.000% thr=10.80 rps p95=96.0ms -> PASS
+[load] c2 n=2    run=1 เริ่ม 2026-12-23T12:00:13.767Z (warm-up 10s + วัด 60s)
+[load] c2 n=2    run=1  ส่ง=1453 นับ=1238 err=0.000% thr=20.63 rps p95=104.0ms -> PASS
+[load] c2 n=4    run=1 เริ่ม 2026-12-23T12:01:25.145Z (warm-up 10s + วัด 60s)
+[load] c2 n=4    run=1  ส่ง=3043 นับ=2604 err=0.000% thr=43.40 rps p95=104.0ms -> PASS
+[load] c2 n=8    run=1 เริ่ม 2026-12-23T12:02:36.775Z (warm-up 10s + วัด 60s)
+[load] c2 n=8    run=1  ส่ง=5658 นับ=4855 err=0.000% thr=80.92 rps p95=117.0ms -> PASS
+[load] c2 n=16   run=1 เริ่ม 2026-12-23T12:03:48.267Z (warm-up 10s + วัด 60s)
+[load] c2 n=16   run=1  ส่ง=7671 นับ=6498 err=0.000% thr=108.30 rps p95=196.0ms -> PASS
+[load] c2 n=32   run=1 เริ่ม 2026-12-23T12:04:59.918Z (warm-up 10s + วัด 60s)
+[load] c2 n=32   run=1  ส่ง=8635 นับ=7333 err=0.000% thr=122.22 rps p95=380.0ms -> PASS
+[load] c2 n=48   run=1 เริ่ม 2026-12-23T12:06:11.708Z (warm-up 10s + วัด 60s)
+[load] c2 n=48   run=1  ส่ง=7566 นับ=6432 err=0.000% thr=107.20 rps p95=559.0ms -> PASS
+[load] c2 n=64   run=1 เริ่ม 2026-12-23T12:07:23.787Z (warm-up 10s + วัด 60s)
+[load] c2 n=64   run=1  ส่ง=7614 นับ=6816 err=0.000% thr=113.60 rps p95=733.0ms -> PASS
+[load] c2 n=96   run=1 เริ่ม 2026-12-23T12:08:36.030Z (warm-up 10s + วัด 60s)
+[load] c2 n=96   run=1  ส่ง=7605 นับ=6528 err=0.000% thr=108.80 rps p95=1126.0ms -> FAIL
+[load] c2 n=128  run=1 เริ่ม 2026-12-23T12:09:48.682Z (warm-up 10s + วัด 60s)
+[load] c2 n=128  run=1  ส่ง=8518 นับ=7296 err=0.000% thr=121.60 rps p95=1259.0ms -> FAIL
+[load] หยุด: ไม่ผ่าน SLO 2 ขั้นติดกัน (ขั้นสุดท้าย n=128)
+[load] summary: c1=96 c2=64 c3=0
+[load] c3 n=1    run=1 เริ่ม 2026-12-23T12:12:24.146Z (warm-up 10s + วัด 60s)
+[load] c3 n=1    run=1  ส่ง=912 นับ=909 err=0.000% thr=15.15 rps p95=60.0ms -> PASS
+[load] c3 n=2    run=1 เริ่ม 2026-12-23T12:13:36.656Z (warm-up 10s + วัด 60s)
+[load] c3 n=2    run=1  ส่ง=2684 นับ=2303 err=0.000% thr=38.38 rps p95=59.0ms -> PASS
+[load] c3 n=4    run=1 เริ่ม 2026-12-23T12:14:49.298Z (warm-up 10s + วัด 60s)
+[load] c3 n=4    run=1  ส่ง=4590 นับ=4157 err=0.000% thr=69.28 rps p95=69.0ms -> PASS
+[load] c3 n=8    run=1 เริ่ม 2026-12-23T12:16:01.597Z (warm-up 10s + วัด 60s)
+[load] c3 n=8    run=1  ส่ง=5812 นับ=4971 err=0.000% thr=82.85 rps p95=108.0ms -> PASS
+[load] c3 n=16   run=1 เริ่ม 2026-12-23T12:17:13.967Z (warm-up 10s + วัด 60s)
+[load] c3 n=16   run=1  ส่ง=11605 นับ=10397 err=0.000% thr=173.28 rps p95=109.0ms -> PASS
+[load] c3 n=32   run=1 เริ่ม 2026-12-23T12:18:26.599Z (warm-up 10s + วัด 60s)
+[load] c3 n=32   run=1  ส่ง=23986 นับ=20929 err=0.000% thr=348.82 rps p95=116.0ms -> PASS
+[load] c3 n=48   run=1 เริ่ม 2026-12-23T12:19:39.542Z (warm-up 10s + วัด 60s)
+[load] c3 n=48   run=1  ส่ง=31300 นับ=27620 err=0.000% thr=460.33 rps p95=130.0ms -> PASS
+[load] c3 n=64   run=1 เริ่ม 2026-12-23T12:20:53.000Z (warm-up 10s + วัด 60s)
+[load] c3 n=64   run=1  ส่ง=35646 นับ=31679 err=0.000% thr=527.98 rps p95=144.0ms -> PASS
+[load] c3 n=96   run=1 เริ่ม 2026-12-23T12:22:07.060Z (warm-up 10s + วัด 60s)
+[load] c3 n=96   run=1  ส่ง=43055 นับ=38779 err=0.000% thr=646.32 rps p95=178.0ms -> PASS
+[load] c3 n=128  run=1 เริ่ม 2026-12-23T12:23:22.060Z (warm-up 10s + วัด 60s)
+[load] c3 n=128  run=1  ส่ง=45405 นับ=42744 err=0.000% thr=712.40 rps p95=228.0ms -> PASS
+[load] c3 n=192  run=1 เริ่ม 2026-12-23T12:24:39.704Z (warm-up 10s + วัด 60s)
+[load] c3 n=192  run=1  ส่ง=47059 นับ=42771 err=0.000% thr=712.85 rps p95=312.0ms -> PASS
+[load] c3 n=256  run=1 เริ่ม 2026-12-23T12:25:56.762Z (warm-up 10s + วัด 60s)
+[load] c3 n=256  run=1  ส่ง=43375 นับ=40897 err=0.000% thr=681.62 rps p95=435.0ms -> PASS
+[load] ครบทุกขั้นของ c3
+[load] summary: c1=96 c2=64 c3=256
+[failover] capacity c3 = 256 -> N_f = 128 ผู้ใช้
+Traceback (most recent call last):
+  File "/root/hw/gpu2/common/failrun.py", line 268, in <module>
+    main()
+  File "/root/hw/gpu2/common/failrun.py", line 264, in main
+    sys.exit(run(a))
+             ^^^^^^
+  File "/root/hw/gpu2/common/failrun.py", line 122, in run
+    stop_cmd = a.stop_cmd or default_stop_cmd(a.track, os.path.abspath(os.path.expanduser(a.state)))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/hw/gpu2/common/failrun.py", line 49, in default_stop_cmd
+    '( f="%s/up_%d.pid"; '
+TypeError: not all arguments converted during string formatting
+[failover] capacity c3 = 256 -> N_f = 128 ผู้ใช้
+[failover] stop-cmd: ( f="/root/hw/state/up_8201.pid"; [ -f "$f" ] && kill -9 -"$(cat "$f")" 2>/dev/null; [ -f "$f" ] && kill -9 "$(cat "$f")" 2>/dev/null; pkill -9 -f "port=8201" 2 ...
+[failover] พอร์ตกลุ่ม GPU1 ที่เปิดอยู่ตอนนี้: [8201, 8202, 8203, 8204]
+[failover] t0=2026-12-23T12:40:50.507Z ยิง 90 วินาที (ดับ GPU1 ที่วินาทีที่ 30)
+[failover] t=30.0s ดับกลุ่ม GPU1 rc=-9 · พอร์ตที่ปิดแล้ว 1/4
+[failover] !! ยังมีพอร์ต GPU1 เปิดอยู่: [8202, 8203, 8204]
+[failover] จบการยิง · ส่งไป 65085 คำขอ
+[12:42:21] เปิดกลุ่ม GPU 1 กลับ (best.pt)
+[12:42:21]   สั่งเปิดพอร์ต 8201 บน GPU 1 (weights=best.pt max_batch=32)
+[12:42:21]   พอร์ต 8202 ขึ้นอยู่แล้ว
+[12:42:21]   พอร์ต 8203 ขึ้นอยู่แล้ว
+[12:42:21]   พอร์ต 8204 ขึ้นอยู่แล้ว
+[12:42:27]   พอร์ต 8201 พร้อม (6s)
+[12:42:27]   พอร์ต 8202 พร้อม (0s)
+[12:42:27]   พอร์ต 8203 พร้อม (0s)
+[12:42:27]   พอร์ต 8204 พร้อม (0s)
+[failover] เปิด GPU1 กลับ rc=0 ที่ t=90.5s
+[failover] เขียน /root/hw/results/serving/failover_timeline.json
+[failover] nginx_error.log มีบรรทัดที่อ้างพอร์ต GPU1: 68 (ต้อง > 0 เพื่อผ่าน K11)
+[failover] errors 0_30=0  30_40=0  40_90=0  pass=True

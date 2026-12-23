@@ -1,0 +1,17 @@
+{
+ "tag": "hw-42a-gakesk",
+ "base_model": "yolo11s.pt",
+ "method": "finetune",
+ "seed": 1405513316,
+ "epochs": 12,
+ "batch_size": 32,
+ "learning_rate": 0.01,
+ "image_size": 640,
+ "gpus": 1,
+ "conf_threshold": 0.35,
+ "selected_checkpoint": "best.pt (เลือกจาก mAP50 บน validation เท่านั้น · epoch 12)",
+ "baseline_checkpoint": "weights/epoch2.pt = จบ epoch 3",
+ "conf_threshold_selected_on": "validation 486 ภาพ (กวาด 0.10-0.90 step 0.05 · status_agreement สูงสุด 98.1)",
+ "train_seconds": 137.6,
+ "nonce": "gakeskwwl5e2"
+}

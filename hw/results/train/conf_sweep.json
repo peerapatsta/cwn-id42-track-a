@@ -1,0 +1,78 @@
+{
+ "tag": "hw-42a-gakesk",
+ "n_val": 486,
+ "selected": {
+  "conf_threshold": 0.35,
+  "status_agreement": 98.1
+ },
+ "sweep": [
+  {
+   "conf_threshold": 0.1,
+   "status_agreement": 90.9
+  },
+  {
+   "conf_threshold": 0.15,
+   "status_agreement": 94.9
+  },
+  {
+   "conf_threshold": 0.2,
+   "status_agreement": 96.3
+  },
+  {
+   "conf_threshold": 0.25,
+   "status_agreement": 97.7
+  },
+  {
+   "conf_threshold": 0.3,
+   "status_agreement": 97.7
+  },
+  {
+   "conf_threshold": 0.35,
+   "status_agreement": 98.1
+  },
+  {
+   "conf_threshold": 0.4,
+   "status_agreement": 97.9
+  },
+  {
+   "conf_threshold": 0.45,
+   "status_agreement": 95.1
+  },
+  {
+   "conf_threshold": 0.5,
+   "status_agreement": 92.0
+  },
+  {
+   "conf_threshold": 0.55,
+   "status_agreement": 86.4
+  },
+  {
+   "conf_threshold": 0.6,
+   "status_agreement": 76.3
+  },
+  {
+   "conf_threshold": 0.65,
+   "status_agreement": 63.0
+  },
+  {
+   "conf_threshold": 0.7,
+   "status_agreement": 46.7
+  },
+  {
+   "conf_threshold": 0.75,
+   "status_agreement": 32.9
+  },
+  {
+   "conf_threshold": 0.8,
+   "status_agreement": 30.0
+  },
+  {
+   "conf_threshold": 0.85,
+   "status_agreement": 18.9
+  },
+  {
+   "conf_threshold": 0.9,
+   "status_agreement": 0.4
+  }
+ ]
+}
