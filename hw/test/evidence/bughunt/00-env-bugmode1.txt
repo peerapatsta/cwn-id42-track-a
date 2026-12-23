@@ -1,0 +1,17 @@
+=== docker compose -p tca ps ===
+NAME              IMAGE                COMMAND                  SERVICE     CREATED         STATUS                            PORTS
+tca-db-1          postgres:16-alpine   "docker-entrypoint.s…"   db          2 hours ago     Up 2 hours (healthy)              5432/tcp
+tca-mock-ai-0-1   tca-mock-ai-0        "docker-entrypoint.s…"   mock-ai-0   2 hours ago     Up 2 hours (healthy)              8080/tcp
+tca-mock-ai-1-1   tca-mock-ai-1        "docker-entrypoint.s…"   mock-ai-1   2 hours ago     Up 6 minutes (healthy)            8080/tcp
+tca-nginx-1       nginx:1.27-alpine    "/docker-entrypoint.…"   nginx       2 hours ago     Up 2 hours                        80/tcp
+tca-web-1         tca-web              "docker-entrypoint.s…"   web         9 seconds ago   Up 3 seconds (health: starting)   0.0.0.0:3451->3000/tcp
+
+=== env ของ service web ===
+MOCK_DELAY_MS=200
+BUG_MODE=1
+AI_MODE=mock
+ENABLE_TEST_API=1
+STUDENT_TAG=hw-42a-gakesk
+
+=== GET /api/health ===
+{"status":"ok"}

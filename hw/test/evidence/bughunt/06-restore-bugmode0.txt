@@ -1,0 +1,28 @@
+# 06 · ยิงชุดค่าขอบซ้ำหลังคืนค่า BUG_MODE=0 (docker compose up -d --build web)
+# เวลา 2026-12-23T13:50:01.386Z  ·  ฐาน URL http://127.0.0.1:3451
+
+ตรง   TC-R1-1    a3_f3_s3.png         คาด ALERT    ได้ ALERT
+ตรง   TC-R1-2    a4_f3_s3.png         คาด WARN     ได้ WARN
+ตรง   TC-R1-3    a5_f3_s3.png         คาด WARN     ได้ WARN
+ตรง   TC-R1-4    a7_f6_s6.png         คาด WARN     ได้ WARN
+ตรง   TC-R1-5    a8_f6_s6.png         คาด OK       ได้ OK
+ตรง   TC-R1-6    a9_f6_s6.png         คาด OK       ได้ OK
+ตรง   TC-R2-1    a12_f12_s0.png       คาด ALERT    ได้ ALERT
+ตรง   TC-R3-1    a12_f12_s1.png       คาด WARN     ได้ WARN
+ตรง   TC-R3-2    a12_f12_s2.png       คาด WARN     ได้ WARN
+ตรง   TC-R3-3    a12_f12_s3.png       คาด OK       ได้ OK
+ตรง   TC-R3-4    a12_f12_s4.png       คาด OK       ได้ OK
+ตรง   TC-R4-1    a0_f0_s0_r41.png     คาด INVALID  ได้ INVALID
+ตรง   TC-R4-2    a1_f0_s0.png         คาด ALERT    ได้ ALERT
+ตรง   TC-R4-3    a1_f1_s0.png         คาด ALERT    ได้ ALERT
+ตรง   TC-R4-4    a20_f18_s6.png       คาด OK       ได้ OK
+ตรง   TC-R4-5    a20_f19_s6.png       คาด OK       ได้ OK
+ตรง   TC-R4-6    a20_f20_s6.png       คาด INVALID  ได้ INVALID
+ตรง   TC-PRI-2   a30_f15_s1.png       คาด INVALID  ได้ INVALID
+ตรง   TC-MOCK-1  cooler.jpg           คาด OK       ได้ OK
+
+G3 ชุดด่วน 6 : HTTP 400 · 0 แถว   (ถูกต้อง = 4xx · 0 แถว)
+G3 ชุดด่วน 5 : HTTP 201 · 5 แถว   (ถูกต้อง = 2xx · 5 แถว)
+G6 ที่ 201   : HTTP 429 · Retry-After 60 · 200 แถว   (ถูกต้อง = 429 · 60 · 200 แถว)
+
+สรุป: ค่าขอบที่ไม่ตรง 0 จาก 19 จุด → ระบบกลับมาถูกต้องตามกติกา

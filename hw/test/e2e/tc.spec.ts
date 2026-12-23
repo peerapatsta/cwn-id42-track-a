@@ -536,9 +536,36 @@ test("TC-UP-2", async ({ page }) => {
   } finally { dc("start mock-ai-1"); }
 });
 
-test("TC-BUG-1", async () => {
-  // รันแยกเป็นระยะ D5 (ต้อง rebuild ด้วย BUG_MODE=1) — ผลดิบอยู่ที่ hw/test/evidence/bughunt/
-  test.skip(true, "ดำเนินการในสคริปต์ bughunt (ดู hw/test/evidence/bughunt/ และ BUG-HUNT.md)");
+test("TC-BUG-1", async ({ page }) => {
+  // รันเฉพาะรอบที่เปิดเว็บด้วย BUG_MODE=1 แล้ว (ระยะ D5) — ผลดิบอยู่ที่ hw/test/evidence/bughunt/
+  test.skip(process.env.TC_BUG_MODE !== "1", "ต้องเปิดเว็บด้วย BUG_MODE=1 ก่อน (ดู BUG-HUNT.md)");
+  const found: string[] = [];
+  await loginOk(page, "staff1");
+  // บั๊ก 1 · R1 เส้น T = 20
+  await uiSubmit(page, [{ name: "a7_f6_s6.png" }, { name: "a8_f6_s6.png" }, { name: "a9_f6_s6.png" }]);
+  const r1 = await waitFinal(page, 3, 90_000);
+  const st = (n: string) => r1.find((r) => r.filename.includes(n))!.status;
+  console.log(`[TC-BUG-1] R1: a7_f6_s6=${st("a7_f6_s6")} a8_f6_s6=${st("a8_f6_s6")} a9_f6_s6=${st("a9_f6_s6")}`);
+  if (st("a8_f6_s6") !== "OK") found.push(`R1 เส้น T=20 ผิด: a8_f6_s6 ได้ ${st("a8_f6_s6")} แทน OK`);
+  // บั๊ก 2 · G3 เพดานชุดด่วน
+  await reset(page.request);
+  await pause(page.request, true);
+  const six = await submit(page.request, names(6, "a8_f8_s8_bu"), true);
+  const sixRows = (await rows(page)).length;
+  console.log(`[TC-BUG-1] G3: ชุดด่วน 6 → HTTP ${six.status()} · แถวใน /results = ${sixRows}`);
+  if (six.status() < 400) found.push(`G3 เพดานชุดด่วนผิด: ชุด 6 ถูกรับ (HTTP ${six.status()} · ${sixRows} แถว)`);
+  // บั๊ก 3 · G6 เพดานคิวปกติ
+  await reset(page.request);
+  await pause(page.request, true);
+  for (let i = 0; i < 6; i++) await submit(page.request, names(30, `a8_f8_s8_bc${i}`));
+  await submit(page.request, names(20, "a8_f8_s8_bd"));
+  const over = await submit(page.request, names(1, "a8_f8_s8_bover"));
+  const overRows = (await rows(page)).length;
+  console.log(`[TC-BUG-1] G6: รายการที่ 201 → HTTP ${over.status()} · Retry-After=${over.headers()["retry-after"] ?? "-"} · แถว=${overRows}`);
+  if (over.status() !== 429) found.push(`G6 เพดานคิวปกติผิด: รายการที่ 201 ถูกรับ (HTTP ${over.status()} · ${overRows} แถว)`);
+  console.log(`[TC-BUG-1] จับได้ ${found.length} กติกา:\n${found.join("\n")}`);
+  expect(found.length, `ต้องพบกติกาที่ผิดอย่างน้อย 3 ข้อ · พบ: ${JSON.stringify(found)}`).toBeGreaterThanOrEqual(3);
+  await page.waitForTimeout(900);
 });
 
 // ══════════ 2.4 จากระยะสำรวจและการตรวจไขว้ (6 ข้อ) ══════════

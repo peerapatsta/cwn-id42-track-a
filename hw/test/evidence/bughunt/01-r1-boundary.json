@@ -1,0 +1,123 @@
+{
+ "คำอธิบาย": "สถานะที่ได้จริงของค่าขอบ R1 (และ R2 ของแทร็ก B) ทั้งสองโหมด · ยิงด้วย hw/test/e2e รอบเดียวกับ TEST-REPORT.md",
+ "bugmode0": {
+  "at": "2026-12-23T13:47:18.557Z",
+  "rows": [
+   {
+    "tc": "TC-R1-1",
+    "file": "a3_f3_s3.png",
+    "expected": "ALERT",
+    "actual": "ALERT",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-2",
+    "file": "a4_f3_s3.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-3",
+    "file": "a5_f3_s3.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-4",
+    "file": "a7_f6_s6.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-5",
+    "file": "a8_f6_s6.png",
+    "expected": "OK",
+    "actual": "OK",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-6",
+    "file": "a9_f6_s6.png",
+    "expected": "OK",
+    "actual": "OK",
+    "match": true
+   }
+  ]
+ },
+ "bugmode1": {
+  "at": "2026-12-23T13:48:53.432Z",
+  "rows": [
+   {
+    "tc": "TC-R1-1",
+    "file": "a3_f3_s3.png",
+    "expected": "ALERT",
+    "actual": "ALERT",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-2",
+    "file": "a4_f3_s3.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-3",
+    "file": "a5_f3_s3.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-4",
+    "file": "a7_f6_s6.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-5",
+    "file": "a8_f6_s6.png",
+    "expected": "OK",
+    "actual": "WARN",
+    "match": false
+   },
+   {
+    "tc": "TC-R1-6",
+    "file": "a9_f6_s6.png",
+    "expected": "OK",
+    "actual": "OK",
+    "match": true
+   }
+  ]
+ },
+ "bugmode0_restore": {
+  "at": "2026-12-23T13:50:01.386Z",
+  "rows": [
+   {
+    "tc": "TC-R1-4",
+    "file": "a7_f6_s6.png",
+    "expected": "WARN",
+    "actual": "WARN",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-5",
+    "file": "a8_f6_s6.png",
+    "expected": "OK",
+    "actual": "OK",
+    "match": true
+   },
+   {
+    "tc": "TC-R1-6",
+    "file": "a9_f6_s6.png",
+    "expected": "OK",
+    "actual": "OK",
+    "match": true
+   }
+  ]
+ }
+}
