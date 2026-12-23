@@ -1,31 +1,21 @@
 {
-  "examinee_id": 42,
+  "examinee": 42,
   "employee_id": "33665",
   "full_name": "พีระภัทร์ เศรษฐพรนรา",
-  "track": "A",
   "problem": 10,
+  "track": "A",
+  "tag": "hw-42a-gakesk",
+  "hw_final_commit": "<เติมหลัง tag hw-final>",
   "problem_name": "CoolerCheck",
   "nonce": "gakeskwwl5e2",
-  "student_tag": "hw-42a-gakesk",
   "seed": 1405513316,
   "github": {
     "owner": "peerapatsta",
     "repo": "cwn-id42-track-a",
     "tag": "hw-final"
   },
-  "vast": {
-    "instance_id": 67456271,
-    "cost_usd": 1.461,
-    "gpu": "NVIDIA GeForce RTX 3090 x2"
-  },
   "release_assets": [
     "best.pt",
     "baseline.pt"
-  ],
-  "evidence": {
-    "heartbeat_lines": 2050,
-    "predictions": 200,
-    "failover_total": 5363,
-    "failover_failed": 0
-  }
+  ]
 }
